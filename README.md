@@ -21,7 +21,7 @@ For each fault, faultline reports detection time, recovery time, requests lost, 
 
 Corrupted responses under `corrupt_output`: 1456 (1287 to 1741) for vLLM, 1362 (951 to 1423) for SGLang. Under every other fault, 0 to 4.
 
-Full reports, baselines and logs are in `[results/vllm-h100/](results/vllm-h100/)` and `[results/sglang-h100/](results/sglang-h100/)`.
+Full reports, baselines and logs are in [`results/vllm-h100/`](results/vllm-h100/) and [`results/sglang-h100/`](results/sglang-h100/).
 
 ## Findings
 
@@ -37,7 +37,7 @@ Full reports, baselines and logs are in `[results/vllm-h100/](results/vllm-h100/
 
 ## Light load
 
-One run used 8 requests in flight. At this load, one worker could absorb all the traffic, so killing the other one didn't change anything and most faults looked harmless. That run is kept in `[results/vllm-h100/c8-run1/` but the main results use 64.
+One run used 8 requests in flight. At this load, one worker could absorb all the traffic, so killing the other one didn't change anything and most faults looked harmless. That run is kept in [`results/vllm-h100/c8-run1/`](results/vllm-h100/c8-run1/), but the main results use 64.
 
 ## How it works
 
